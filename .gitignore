@@ -1,0 +1,98 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+config_local.py
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+database/*.sqlite
+
+# Logs
+*.log
+logs/
+nohup.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+.dockerignore
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Temporary files
+*.tmp
+*.temp
+noop
+
+# Security
+*.pem
+*.key
+*.crt
+*.p12
+
+# Telegram Bot specific
+bot_sessions/
+user_data/
+vpn_keys/
+qr_codes/
+
+# Xray specific
+xui_configs/
+inbounds.json
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+test_reports/
+
+# Deployment
+deploy/
+production/
+staging/
